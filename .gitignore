@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.o
+/amecheck
+/reference/amecheck
+/.venv/
+.DS_Store

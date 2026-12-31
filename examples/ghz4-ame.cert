@@ -1,0 +1,7 @@
+AMECERT 1
+claim ame
+dims 2 2 2 2
+field cyclotomic 1
+terms 2
+0 0 0 0 0:1
+1 1 1 1 0:1
