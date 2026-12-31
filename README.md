@@ -112,3 +112,7 @@ The examples illustrate verification of known constructions. This project
 makes no discovery or peer-review claim. It checks a supplied mathematical
 state. It cannot establish how a device was prepared, the novelty of a
 construction or whether a different state with the requested property exists.
+
+## License
+
+[Apache License 2.0](LICENSE)
